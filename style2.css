@@ -1,0 +1,15 @@
+.industry-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.industry-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.industry-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}

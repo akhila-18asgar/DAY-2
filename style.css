@@ -1,0 +1,150 @@
+
+
+.top-bar {
+    background-color: rgb(138, 131, 139);
+    height: 60px;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+img{
+    margin-right: 10px;
+}
+
+body{
+
+    text-align: center;
+    
+}
+.container{
+    background-color: #ffffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+     flex-direction: row-reverse;
+    display: flex;          
+    align-items: center;    
+    gap: 20px;              
+    padding: 20px; 
+    margin-top: 100px;
+}
+.container img{
+    margin-top: 3%;
+
+    width: 40%;  
+    height: auto;
+    border-radius: 10px;
+
+}
+
+.container p{
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: left;
+}
+
+.new {
+    background-color: #ffffff;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px;
+    margin-top: 150px;
+}
+
+.new img {
+    width: 38%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.textbox {
+    text-align: left;
+    max-width: 50%;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #222;
+    border-left: 5px solid #6c63ff;
+    padding-left: 12px;
+}
+
+.feature-list {
+    list-style: none;
+    padding-left: 0;
+    font-size: 20px;
+    color: #444;
+}
+
+.feature-list li {
+    margin-bottom: 12px;
+    padding-left: 32px;
+    position: relative;
+}
+
+.feature-list li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #6c63ff;
+    font-size: 22px;
+}
+
+.site-footer {
+    background-color: #111;
+    color: white;
+    padding: 40px 0;
+    margin-top: 100px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.footer-content {
+    text-align: center;
+    color: #ffffff;
+}
+
+.site-footer h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.site-footer p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    opacity: 0.85;
+    color: #ffffff;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.footer-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+copyright {
+    font-size: 14px;
+    opacity: 0.6;
+    color: white;
+}
+
