@@ -67,7 +67,7 @@ Technologies Used
 
 Project Structure
 
-DAY-2/
+NovaByte-Solutions/
 │
 ├── index.html
 ├── about.html
@@ -78,8 +78,8 @@ DAY-2/
 ├── Aerospace and Defence.html
 ├── BFS.html
 ├── Healthcare.html
-├── Insurance.html
 ├── Industrial.html
+├── Insurance.html
 ├── Locomotive.html
 ├── mobility.html
 │
